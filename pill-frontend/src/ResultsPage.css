@@ -1,0 +1,14 @@
+.result-container {
+  width: 90%;
+  max-width: 500px;
+  margin: 40px auto;
+  font-family: "SF Pro Display", sans-serif;
+}
+
+.back-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background-color: #ddd;
+  border-radius: 10px;
+  border: none;
+}

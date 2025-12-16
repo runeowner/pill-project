@@ -1,0 +1,12 @@
+runs/
+dataset/
+dataset_classify/
+frontend/
+__pycache__/
+*.png
+*.jpeg
+*.mp4
+*.zip
+*.csv
+*.pt
+!best.pt

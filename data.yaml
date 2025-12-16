@@ -1,0 +1,37 @@
+path: dataset_classify
+train: train
+val: val
+
+augmentation:
+hflip: 0.6          
+vflip: 0.3        
+rotate: 15          
+brightness: 0.3    
+contrast: 0.3       
+saturation: 0.2   
+mixup: 0.2          
+cutout: 0.2      
+gaussian_noise: 0.15  
+blur: 0.2         
+   
+
+names:
+  0: 29002
+  1: 34342
+  2: 37990
+  3: 39916
+  4: 40720
+  5: 40767
+  6: 40792
+  7: 40837
+  8: 40953
+  9: 40990
+  10: 40991
+  11: 41097
+  12: 41107
+  13: 41169
+  14: 41170
+  15: 41172
+  16: 41207
+  17: 41327
+  18: 41344

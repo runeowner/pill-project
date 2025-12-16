@@ -1,0 +1,19 @@
+numpy==1.26.4
+
+# Torch CPU
+https://download.pytorch.org/whl/cpu/torch-2.2.2%2Bcpu-cp310-cp310-linux_x86_64.whl
+https://download.pytorch.org/whl/cpu/torchvision-0.17.2%2Bcpu-cp310-cp310-linux_x86_64.whl
+https://download.pytorch.org/whl/cpu/torchaudio-2.2.2%2Bcpu-cp310-cp310-linux_x86_64.whl
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# 필수 기능
+ultralytics==8.3.236
+fastapi==0.124.2
+uvicorn==0.38.0
+pillow
+opencv-python-headless
+python-multipart
+requests
+pydantic
+google-generativeai>=0.7.0
+python-dotenv

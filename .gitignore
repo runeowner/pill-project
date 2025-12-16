@@ -1,0 +1,45 @@
+# ------------------
+# 글로벌 설정
+# ------------------
+.DS_Store
+node_modules/
+.env
+.env.local
+.env.production
+.env.development
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.log
+
+# ------------------
+# Python / FastAPI / Backend
+# ------------------
+venv/
+.venv/
+runs/
+uploads/
+*.sqlite3
+
+# 모델 체크포인트 (선택)
+# best.pt를 올리면 모델 공개됨 → 깃허브 공개 시 위험
+# private repo면 OK
+best.pt
+*.pt
+*.pth
+
+# ------------------
+# React / Frontend
+# ------------------
+build/
+dist/
+.cache/
+
+# ------------------
+# Docker 관련
+# ------------------
+*.pid
+*.seed

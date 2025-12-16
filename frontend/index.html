@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Pill Classifier</h2>
+
+    <input type="file" id="fileInput">
+    <button onclick="send()">Predict</button>
+
+    <p id="result"></p>
+
+<script>
+async function send() {
+    const file = document.getElementById("fileInput").files[0];
+    const formData = new FormData();
+    formData.append("file", file);
+
+    const res = await fetch("http://localhost:8000/predict", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await res.json();
+    document.getElementById("result").innerText =
+        `Predicted class: ${data.class_id}, confidence: ${data.confidence.toFixed(4)}`;
+}
+</script>
+</body>
+</html>
+
